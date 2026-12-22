@@ -4,35 +4,52 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#062326">
-<meta name="description" content="Terma dan Syarat penggunaan aplikasi Mari Solat.">
-<title>Terma &amp; Syarat | Mari Solat</title>
+<meta name="description" content="Terma dan Syarat / Terms and Conditions for the Mari Solat application.">
+<title>Terma &amp; Syarat | Terms &amp; Conditions — Mari Solat</title>
 <style>
-:root{color-scheme:dark;--bg:#061b1e;--panel:#0b292c;--mint:#63d6b2;--gold:#e4c477;--text:#f3f8f6;--muted:#b8cbc5;--line:rgba(191,224,213,.15)}
+:root{color-scheme:dark;--bg:#061b1e;--mint:#63d6b2;--gold:#e4c477;--text:#f3f8f6;--muted:#b8cbc5;--line:rgba(191,224,213,.15)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at top,#103438 0,var(--bg) 58%);color:var(--text);font:16px/1.75 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-.wrap{width:min(900px,calc(100% - 32px));margin:auto;padding:44px 0 64px}header{text-align:center;padding:30px 20px 34px}
+.wrap{width:min(900px,calc(100% - 32px));margin:auto;padding:36px 0 60px}header{text-align:center;padding:24px 16px 28px}
 .brand{display:inline-grid;place-items:center;width:58px;height:58px;border:1px solid rgba(228,196,119,.5);border-radius:18px;color:var(--gold);font-size:28px;margin-bottom:14px;background:rgba(228,196,119,.08)}
 .eyebrow{color:var(--mint);text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:700}h1{margin:8px 0 6px;font-size:clamp(2rem,6vw,3rem);line-height:1.15}.subtitle{color:var(--muted);margin:0}
-.meta{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margin-top:20px;color:var(--muted);font-size:.9rem}.meta strong{color:var(--text)}
+.meta{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 22px;margin-top:18px;color:var(--muted);font-size:.9rem}.meta strong{color:var(--text)}
+.language{display:flex;justify-content:center;gap:8px;margin:0 auto 22px}
+.language button{border:1px solid var(--line);background:#103438;color:var(--muted);padding:9px 18px;border-radius:999px;font-weight:700;cursor:pointer}
+.language button[aria-pressed="true"]{background:var(--mint);color:#062326;border-color:var(--mint)}
 main{background:linear-gradient(180deg,rgba(11,41,44,.96),rgba(8,32,35,.96));border:1px solid var(--line);border-radius:22px;padding:clamp(22px,5vw,42px);box-shadow:0 22px 70px rgba(0,0,0,.22)}
 .notice{background:rgba(99,214,178,.08);border-left:3px solid var(--mint);padding:14px 18px;border-radius:8px;color:var(--muted);margin-bottom:28px}
-h2{color:var(--mint);font-size:1.18rem;margin:30px 0 8px;line-height:1.4}h2:first-of-type{margin-top:0}p{margin:8px 0 12px}ul{padding-left:22px;margin:8px 0 14px}li{padding-left:4px;margin:5px 0}
-a{color:var(--mint)}.contact{background:#103438;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:14px}.contact p{margin:4px 0}
+h2{color:var(--mint);font-size:1.18rem;margin:28px 0 8px;line-height:1.4}h2:first-of-type{margin-top:0}p{margin:8px 0 12px}ul{padding-left:22px;margin:8px 0 14px}li{padding-left:4px;margin:5px 0}
+.contact{background:#103438;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:14px}.contact p{margin:4px 0}
 footer{text-align:center;color:var(--muted);font-size:.85rem;padding:22px 12px 0}
-@media(max-width:520px){.wrap{width:calc(100% - 20px);padding-top:20px}header{padding:24px 8px 26px}main{border-radius:16px}body{font-size:15px}}
-@media print{body{background:#fff;color:#111}main{background:#fff;color:#111;box-shadow:none;border:1px solid #ddd}h2,a{color:#176b58}.subtitle,.meta,footer,.notice{color:#444}}
+[hidden]{display:none!important}
+@media(max-width:520px){.wrap{width:calc(100% - 20px);padding-top:18px}header{padding:22px 8px}main{border-radius:16px}body{font-size:15px}}
+@media print{body{background:#fff;color:#111}main{background:#fff;color:#111;box-shadow:none;border:1px solid #ddd}h2{color:#176b58}.subtitle,.meta,footer,.notice{color:#444}.language{display:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-<div class="brand" aria-hidden="true">☪</div><div class="eyebrow">Mari Solat</div>
-<h1>Terma &amp; Syarat</h1><p class="subtitle">Syarat penggunaan aplikasi Mari Solat</p>
-<div class="meta"><span><strong>Tarikh berkuat kuasa:</strong> 22 Disember 2026</span><span><strong>Pembangun:</strong> Saifulldin Yusof</span></div>
+<div class="brand" aria-hidden="true">☪</div>
+<div class="eyebrow">Mari Solat</div>
+<h1 id="page-title">Terma &amp; Syarat</h1>
+<p class="subtitle" id="page-subtitle">Syarat penggunaan aplikasi Mari Solat</p>
+<div class="meta">
+<span><strong id="effective-label">Tarikh berkuat kuasa:</strong> 22 Disember 2026</span>
+<span><strong id="developer-label">Pembangun:</strong> Saifulldin Yusof</span>
+</div>
 </header>
+
+<nav class="language" aria-label="Language selection">
+<button type="button" id="ms-button" aria-pressed="true" onclick="setLanguage('ms')">Bahasa Melayu</button>
+<button type="button" id="en-button" aria-pressed="false" onclick="setLanguage('en')">English</button>
+</nav>
+
 <main>
+<section id="malay">
 <div class="notice">Dengan memuat turun, memasang atau menggunakan aplikasi Mari Solat (“Aplikasi”), anda bersetuju untuk terikat dengan Terma dan Syarat ini. Sila baca terma ini sebelum menggunakan Aplikasi.</div>
 <h2>1. Tujuan Aplikasi</h2>
-<p>Mari Solat dibangunkan sebagai aplikasi bantuan untuk memudahkan pengguna mendapatkan maklumat waktu solat, menetapkan peringatan solat dan melihat jadual waktu solat melalui telefon pintar.</p><p>Aplikasi ini disediakan untuk tujuan kemudahan dan rujukan sahaja. Ia bukan pengganti kepada pengesahan rasmi pihak berkuasa agama.</p>
+<p>Mari Solat dibangunkan sebagai aplikasi bantuan untuk memudahkan pengguna mendapatkan maklumat waktu solat, menetapkan peringatan solat dan melihat jadual waktu solat melalui telefon pintar.</p>
+<p>Aplikasi ini disediakan untuk tujuan kemudahan dan rujukan sahaja. Ia bukan pengganti kepada pengesahan rasmi pihak berkuasa agama.</p>
 <h2>2. Maklumat Waktu Solat</h2>
 <p>Aplikasi mendapatkan maklumat waktu solat daripada perkhidmatan API pihak ketiga, termasuk sumber yang berkaitan dengan data waktu solat Malaysia.</p>
 <ul><li>Ketepatan dan ketersediaan maklumat bergantung kepada sumber data yang digunakan.</li><li>Perubahan atau gangguan perkhidmatan API boleh menjejaskan kemas kini waktu solat.</li><li>Pengguna bertanggungjawab memastikan zon atau lokasi yang dipilih adalah betul.</li><li>Pengguna dinasihatkan merujuk jadual waktu solat rasmi daripada pihak berkuasa agama yang berkaitan sekiranya terdapat sebarang perbezaan.</li></ul>
@@ -41,7 +58,8 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:22px 12px 0
 <p>Aplikasi boleh menyimpan maklumat waktu solat yang telah dimuat turun untuk membolehkan pengguna mengaksesnya apabila tiada sambungan Internet.</p>
 <ul><li>Maklumat luar talian mungkin bukan maklumat terkini.</li><li>Kemas kini hanya boleh dilakukan apabila sambungan Internet dan perkhidmatan API tersedia.</li><li>Pembangun tidak bertanggungjawab terhadap kelewatan atau ketidaktepatan yang berpunca daripada penggunaan data yang telah disimpan sebelum ini.</li></ul>
 <h2>4. Kebenaran Lokasi</h2>
-<p>Aplikasi mungkin meminta kebenaran mengakses lokasi peranti bagi membantu menentukan lokasi atau zon waktu solat pengguna. Pengguna boleh menolak kebenaran lokasi dan memilih lokasi atau zon secara manual sekiranya fungsi tersebut disediakan.</p><p>Ketepatan lokasi bergantung kepada peranti, tetapan lokasi dan perkhidmatan yang digunakan.</p>
+<p>Aplikasi mungkin meminta kebenaran mengakses lokasi peranti bagi membantu menentukan lokasi atau zon waktu solat pengguna. Pengguna boleh menolak kebenaran lokasi dan memilih lokasi atau zon secara manual sekiranya fungsi tersebut disediakan.</p>
+<p>Ketepatan lokasi bergantung kepada peranti, tetapan lokasi dan perkhidmatan yang digunakan.</p>
 <h2>5. Peringatan dan Notifikasi Solat</h2>
 <p>Aplikasi menyediakan fungsi peringatan waktu solat termasuk notifikasi dan audio Azan. Pengguna memahami bahawa:</p>
 <ul><li>Peringatan bergantung kepada tetapan notifikasi, kebenaran sistem dan fungsi penggera Android.</li><li>Mod penjimatan bateri, sekatan aplikasi latar belakang, tetapan pengeluar telefon atau sistem operasi boleh menyebabkan notifikasi lewat atau tidak diterima.</li><li>Bunyi Azan bergantung kepada tetapan audio, tahap kelantangan dan keadaan peranti.</li><li>Pengguna boleh mengubah tetapan bunyi atau menghentikan audio Azan melalui kawalan yang disediakan.</li></ul>
@@ -63,10 +81,67 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:22px 12px 0
 <h2>12. Undang-Undang Terpakai</h2>
 <p>Terma dan Syarat ini tertakluk kepada undang-undang Malaysia. Sebarang pertikaian berkaitan penggunaan Aplikasi hendaklah diselesaikan mengikut undang-undang yang terpakai di Malaysia.</p>
 <h2>13. Hubungi Pembangun</h2>
-<div class="contact"><p><strong>Pembangun:</strong> Saifulldin Yusof</p><p><strong>E-mel:</strong> saifulldin.yusof@gmail.com</p></div>
+<div class="contact"><p><strong>Pembangun:</strong> Saifulldin Yusof</p><p><strong>E-mel:</strong> saifulldin.yusof@gmail.com </p></div>
 <p style="margin-top:28px">Dengan menggunakan Aplikasi Mari Solat, anda mengakui bahawa anda telah membaca, memahami dan bersetuju dengan Terma dan Syarat ini.</p>
+</section>
+
+<section id="english" hidden>
+<div class="notice">By downloading, installing or using the Mari Solat application (the “App”), you agree to be bound by these Terms and Conditions. Please read them before using the App.</div>
+<h2>1. Purpose of the App</h2>
+<p>Mari Solat is designed to help users access prayer time information, set prayer reminders and view prayer schedules on their mobile devices.</p>
+<p>The App is provided for convenience and reference purposes only. It is not a substitute for official confirmation from the relevant religious authorities.</p>
+<h2>2. Prayer Time Information</h2>
+<p>The App retrieves prayer time information from third-party API services, including sources related to Malaysian prayer time data.</p>
+<ul><li>The accuracy and availability of information depend on the data sources used.</li><li>Changes to or interruptions of an API service may affect prayer time updates.</li><li>Users are responsible for ensuring that their selected zone or location is correct.</li><li>Users are advised to refer to official prayer schedules issued by the relevant religious authorities if any discrepancy occurs.</li></ul>
+<p>The developer does not guarantee that all prayer time information will always be accurate or available without interruption.</p>
+<h2>3. Offline Data</h2>
+<p>The App may store previously downloaded prayer time information so users can access it when an Internet connection is unavailable.</p>
+<ul><li>Offline information may not be up to date.</li><li>Updates can only be obtained when an Internet connection and the API service are available.</li><li>The developer is not responsible for delays or inaccuracies resulting from the use of previously stored information.</li></ul>
+<h2>4. Location Permission</h2>
+<p>The App may request access to the device's location to help determine the user's location or prayer time zone. Users may deny location permission and manually select a location or zone if that feature is available.</p>
+<p>Location accuracy depends on the device, location settings and services used.</p>
+<h2>5. Prayer Reminders and Notifications</h2>
+<p>The App provides prayer time reminders, including notifications and Adhan audio. Users acknowledge that:</p>
+<ul><li>Reminders depend on notification settings, system permissions and Android alarm functionality.</li><li>Battery-saving modes, background activity restrictions, phone manufacturer settings or the operating system may delay or prevent notifications.</li><li>Adhan playback depends on audio settings, volume level and device conditions.</li><li>Users can change sound settings or stop Adhan playback using the controls provided.</li></ul>
+<p>The developer does not guarantee that every reminder will be delivered at the exact scheduled time under all circumstances.</p>
+<h2>6. Adhan Audio Content</h2>
+<p>Adhan audio provided in the App is intended as a reminder for users. Users are responsible for choosing suitable audio settings and volume levels for their surroundings.</p>
+<h2>7. Use of the App</h2>
+<p>Users agree to:</p>
+<ul><li>Use the App lawfully and responsibly.</li><li>Not modify, hack or interfere with the operation of the App.</li><li>Not use the App for any unlawful purpose.</li><li>Ensure that their device has the settings and permissions required for the App's functions.</li></ul>
+<h2>8. Third-Party Services</h2>
+<p>The App may rely on third-party services, including API providers, Internet connectivity and Android system services. The developer does not have full control over the availability, changes, interruptions or policies of those third-party services. Use of third-party services may also be subject to their respective terms and policies.</p>
+<h2>9. Limitation of Liability</h2>
+<p>To the extent permitted by applicable law, the developer is not responsible for:</p>
+<ul><li>Errors or discrepancies in prayer time information from data sources.</li><li>Failed or delayed notifications and reminders.</li><li>API service interruptions or Internet connectivity issues.</li><li>Damage or loss of data caused by device or operating system problems.</li><li>Loss or inconvenience arising from use of the App.</li></ul>
+<p>Users are responsible for verifying prayer times with the relevant official sources. Nothing in these Terms is intended to exclude any liability that cannot be excluded under applicable law.</p>
+<h2>10. Privacy and User Data</h2>
+<p>The use of location information, app settings and other data is subject to the Mari Solat Privacy Policy. Users are encouraged to read the Privacy Policy to understand how their information is used, stored and handled.</p>
+<h2>11. Changes to the App and These Terms</h2>
+<p>The developer may add, modify or discontinue App features, update content and services, and revise these Terms and Conditions from time to time. Any changes will be published through the App or relevant official channels.</p>
+<h2>12. Governing Law</h2>
+<p>These Terms and Conditions are governed by the laws of Malaysia. Any dispute relating to the use of the App shall be handled in accordance with applicable Malaysian law.</p>
+<h2>13. Contact the Developer</h2>
+<div class="contact"><p><strong>Developer:</strong> Saifulldin Yusof</p><p><strong>Email:</strong> saifulldin.yusof@gmail.com </p></div>
+<p style="margin-top:28px">By using the Mari Solat App, you acknowledge that you have read, understood and agreed to these Terms and Conditions.</p>
+</section>
 </main>
-<footer>&copy; 2026 Mari Solat. Hak cipta terpelihara.</footer>
+<footer>&copy; 2026 Mari Solat. All rights reserved.</footer>
 </div>
+<script>
+function setLanguage(language) {
+  const isMalay = language === 'ms';
+  document.documentElement.lang = language;
+  document.getElementById('malay').hidden = !isMalay;
+  document.getElementById('english').hidden = isMalay;
+  document.getElementById('ms-button').setAttribute('aria-pressed', String(isMalay));
+  document.getElementById('en-button').setAttribute('aria-pressed', String(!isMalay));
+  document.getElementById('page-title').textContent = isMalay ? 'Terma & Syarat' : 'Terms & Conditions';
+  document.getElementById('page-subtitle').textContent = isMalay ? 'Syarat penggunaan aplikasi Mari Solat' : 'Terms of use for the Mari Solat application';
+  document.getElementById('effective-label').textContent = isMalay ? 'Tarikh berkuat kuasa:' : 'Effective date:';
+  document.getElementById('developer-label').textContent = isMalay ? 'Pembangun:' : 'Developer:';
+  document.title = isMalay ? 'Terma & Syarat | Mari Solat' : 'Terms & Conditions | Mari Solat';
+}
+</script>
 </body>
 </html>
