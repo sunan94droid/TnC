@@ -14,7 +14,7 @@
     .language{display:flex;justify-content:center;gap:8px;margin:0 auto 20px}.language button{border:1px solid var(--line);background:#103438;color:var(--muted);padding:9px 18px;border-radius:999px;font-weight:700;cursor:pointer}.language button[aria-pressed="true"]{background:var(--mint);color:#062326;border-color:var(--mint)}
     main{background:linear-gradient(180deg,rgba(11,41,44,.97),rgba(8,32,35,.97));border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,40px);box-shadow:0 22px 70px rgba(0,0,0,.22)}
     .intro,.note{background:rgba(99,214,178,.08);border-left:3px solid var(--mint);padding:14px 18px;border-radius:8px;color:var(--muted);margin:0 0 24px}.note{margin:18px 0 0}.section{padding:0 0 22px;margin:0 0 22px;border-bottom:1px solid var(--line)}.section:last-child{border:0;margin:0;padding:0}h2{color:var(--mint);font-size:1.2rem;margin:0 0 10px;line-height:1.4}h3{color:var(--gold);font-size:1rem;margin:20px 0 8px}p{margin:8px 0 12px}ul,ol{padding-left:23px;margin:8px 0 14px}li{padding-left:4px;margin:6px 0}strong{color:var(--text)}a{color:var(--mint);text-underline-offset:3px}
-    figure{margin:18px auto 10px;text-align:center}figure img{display:block;max-width:100%;height:auto;margin:auto;border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 34px rgba(0,0,0,.22)}figcaption{color:var(--muted);font-size:.9rem;margin-top:9px}.app-shot{width:min(360px,100%)}.widget-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:16px}.widget-card{margin:0;background:#071f22;border:1px solid var(--line);border-radius:16px;padding:12px}.widget-card img{width:100%;border:0;border-radius:10px;box-shadow:none}.widget-card figcaption{line-height:1.45}.steps{counter-reset:step;list-style:none;padding:0}.steps li{counter-increment:step;display:grid;grid-template-columns:36px 1fr;gap:10px;align-items:start;margin:12px 0}.steps li::before{content:counter(step);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--mint);color:#062326;font-weight:800}.footer{text-align:center;color:var(--muted);font-size:.86rem;padding:20px 10px 0}[hidden]{display:none!important}
+    figure{margin:18px auto 10px;text-align:center}figure img{display:block;max-width:100%;height:auto;margin:auto;border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 34px rgba(0,0,0,.22)}figcaption{color:var(--muted);font-size:.9rem;margin-top:9px}.app-shot{width:min(360px,100%)}.widget-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:16px}.widget-card{margin:0;background:#071f22;border:1px solid var(--line);border-radius:16px;padding:12px}.widget-card img{width:100%;border:0;border-radius:10px;box-shadow:none}.widget-card figcaption{line-height:1.45}.steps{counter-reset:step;list-style:none;padding:0}.steps li{counter-increment:step;display:grid;grid-template-columns:36px 1fr;gap:10px;align-items:start;margin:12px 0}.steps li::before{content:counter(step);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--mint);color:#062326;font-weight:800}.footer{text-align:center;color:var(--muted);font-size:.86rem;padding:20px 10px 0}[hidden],#malay[hidden],#english[hidden]{display:none!important}
     @media(max-width:520px){.wrap{width:calc(100% - 18px);padding-top:16px}main{border-radius:16px}body{font-size:15px}.language button{padding:8px 14px}}
     @media print{body{background:#fff;color:#111}main{background:#fff;color:#111;box-shadow:none;border:1px solid #ddd}h2,h3{color:#176b58}.subtitle,.intro,.note,figcaption,.footer{color:#444}.language{display:none}.widget-card{background:#fff;border-color:#ccc}}
   </style>
@@ -93,7 +93,7 @@
         </section>
       </section>
 
-      <section id="english" hidden>
+      <section id="english" hidden style="display:none">
         <p class="intro">A quick guide to prayer times, reminders and adding a Mari Solat widget to your Android home screen.</p>
 
         <section class="section">
@@ -161,7 +161,9 @@
       const isMalay = language === 'ms';
       document.documentElement.lang = language;
       document.getElementById('malay').hidden = !isMalay;
+      document.getElementById('malay').style.display = isMalay ? 'block' : 'none';
       document.getElementById('english').hidden = isMalay;
+      document.getElementById('english').style.display = isMalay ? 'none' : 'block';
       document.getElementById('ms-button').setAttribute('aria-pressed', String(isMalay));
       document.getElementById('en-button').setAttribute('aria-pressed', String(!isMalay));
       document.getElementById('page-title').textContent = isMalay ? 'Panduan Pengguna' : 'User Manual';
